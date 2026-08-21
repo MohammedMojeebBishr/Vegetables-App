@@ -1,147 +1,143 @@
-🥬🍎 Paris Fruits & Vegetables Store
-🌿 Fresh Every Day... For Better Health 🌿
-Paris Fruits & Vegetables Store is a modern and unique app designed to provide a fast and seamless shopping experience for fresh fruits and vegetables, featuring an elegant user interface that combines simplicity, beauty, and ease of use.
+# 🥬🍎 Paris Fruit & Vegetable Store
 
-🥕 Handpicked Quality • 🍎 Daily Freshness • 🚚 Fast Delivery • 🌿 Natural Products
 
-✨ App Concept
-The app offers an integrated e-commerce shopping experience for fresh produce lovers. Users can browse products, view prices and details, add items to the cart, and complete their orders effortlessly.
+## 🌿 Fresh Every Day... For a Healthier Life 🌿
 
-It is designed to be more than just an online store—it is a healthy and modern shopping experience that makes accessing fresh produce faster and easier.
+**Paris Fruit & Vegetable Store** is a modern and distinctive application designed to provide an easy and fast shopping experience for **fresh fruits and vegetables**, featuring an elegant user interface that combines simplicity, beauty, and ease of use.
 
-🍅 Key Features
-🛍️ Integrated E-Commerce Store
-Well-organized product displays.
+ 🥕 Carefully Selected Quality • 🍎 Daily Freshness • 🚚 Fast Delivery • 🌿 Natural Products
 
-High-quality, clear product images.
 
-Clear pricing, unit, and quantity details.
+---
 
-Comprehensive product information.
+## ✨ Application Concept
 
-Intuitive categories for easy navigation.
+The application provides a complete online shopping experience for people who love fresh fruits and vegetables. Users can browse products, view prices and details, add products to their shopping cart, and easily place orders.
 
-🔎 Smart Search
+The application is designed to be more than just an online store. It provides a **modern and healthy shopping experience** that makes accessing fresh products easier and faster.
+
+---
+
+## 🍅 Key Features
+
+### 🛍️ Complete Online Store
+
+* Organized display of fruits and vegetables.
+* Clear, high-quality product images.
+* Display of price, unit, and quantity.
+* Complete product details.
+* Easy-to-use product categories.
+
+### 🔎 Smart Search
+
 Users can quickly search for:
 
-🍎 Fruits
+* 🍎 Fruits
+* 🥕 Vegetables
+* 🥬 Leafy Greens
+* 🍅 Seasonal Products
+* 🧺 Offers & Bundles
 
-🥕 Vegetables
+### 🏷️ Product Categories
 
-🥬 Leafy Greens
+**🍎 Fruits**
 
-🍅 Seasonal Products
+* Apples
+* Oranges
+* Bananas
+* Grapes
+* Strawberries
+* Pomegranates
+* And more
 
-🧺 Offers & Bundles
+**🥬 Vegetables**
 
-🏷️ Product Categories
-🍎 Fruits
+* Tomatoes
+* Cucumbers
+* Carrots
+* Potatoes
+* Onions
+* Peppers
+* Broccoli
+* And more
 
-Apples
+**🌿 Fresh Products**
 
-Oranges
+* Leafy Greens
+* Herbs
+* Daily Fresh Products
+* Seasonal Products
 
-Bananas
+---
 
-Grapes
+## 🛒 Shopping Cart
 
-Strawberries
+The application provides an easy and professional shopping cart that allows users to:
 
-Pomegranates
+* ➕ Add products.
+* ➖ Adjust quantities.
+* 🗑️ Remove products.
+* 💰 Automatically calculate the total.
+* 📦 Review the order before checkout.
 
-And more...
+---
 
-🥬 Vegetables
+## ❤️ Favorites
 
-Tomatoes
+Users can save their favorite products for quick access in the future.
 
-Cucumbers
+The **heart animation when adding a product to favorites ❤️** adds a beautiful interactive touch that makes the shopping experience more engaging.
 
-Carrots
+---
 
-Potatoes
+## 🚚 Orders & Delivery
 
-Onions
+After selecting their products, users can review their order, enter delivery information, and track the order status.
 
-Peppers
+### Order Status
 
-Broccoli
+`Order Created` → `Preparing` → `Out for Delivery` → `Delivered` ✅
 
-And more...
+---
 
-🌿 Fresh Produce
+## 🌱 Modern User Experience
 
-Leafy Greens
+The interface is designed using a **Modern Grocery UI** approach, focusing on:
 
-Herbs
+* Clean and organized design.
+* Attractive product cards.
+* High-quality product images.
+* Smooth animations and transitions.
+* Clear and intuitive icons.
+* Easy-to-use buttons.
+* Responsive design for different screen sizes.
+* Complete Arabic experience with **RTL** support.
 
-Daily Produce
+---
 
-Seasonal Produce
+### 📦 Orders
 
-🛒 Shopping Cart
-The app features an easy, professional shopping cart allowing users to:
+Track previous and current orders and their status.
 
-➕ Add products.
+### 👤 Personal Account
 
-➖ Adjust quantities.
-
-🗑️ Remove items.
-
-💰 Calculate the total automatically.
-
-📦 Review the order before checkout.
-
-❤️ Favorites
-Users can save their favorite items for quick access in the future.
-
-Heartbeat Animation on Favorite ❤️ adds an interactive touch that brings the app experience to life.
-
-🚚 Ordering & Delivery
-After selecting products, users can review their cart, enter delivery details, and track their order status.
-
-Order Stages
-Order Placed → In Preparation → Out for Delivery → Delivered ✅
-
-🌱 Modern User Experience
-The interface is designed with a Modern Grocery UI approach, focusing on:
-
-Clean and organized layout.
-
-Attractive product cards.
-
-Real product photography.
-
-Smooth animations and transitions.
-
-Clear iconography.
-
-User-friendly buttons.
-
-Responsive design across all screen sizes.
-
-Full Arabic support and RTL layout.
-
-📦 Orders
-Track active and past orders and their statuses.
-
-👤 Profile
 Manage:
 
-User Profile.
+* User information.
+* Addresses.
+* Orders.
+* Favorites.
+* Settings.
 
-Addresses.
+---
 
-Order History.
+## 👨‍💻 Development & Design
 
-Favorites.
+**Mohammed Mojeeb Bishr**
 
-Settings.
+---
 
-👨‍💻 Development & Design
-Mohammed Mujeeb Basher
+## 📞 Contact
 
-📞 Contact
-+967 772062777
-
-+967 782807337
+* +967 772062777
+* +967 782807337
