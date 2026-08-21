@@ -1,0 +1,14 @@
+﻿
+warning - Unused import: 'package:flutter/material.dart'. Try removing the import directive - lib\data\mock_data.dart:1:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\screens\checkout_flow_screen.dart:98:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\screens\home_screen.dart:255:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\screens\notifications_screen.dart:69:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\screens\product_details_screen.dart:141:55 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre. Try replacing the use of the deprecated member with the replacement - lib\screens\settings_screen.dart:42:19 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre. Try replacing the use of the deprecated member with the replacement - lib\screens\settings_screen.dart:51:19 - deprecated_member_use
+warning - Unused import: 'home_screen.dart'. Try removing the import directive - lib\screens\splash_screen.dart:3:8 - unused_import
+warning - Unused import: 'login_screen.dart'. Try removing the import directive - lib\screens\splash_screen.dart:4:8 - unused_import
+   info - The private field _userAddress could be 'final'. Try making the field 'final' - lib\state\app_state.dart:10:10 - prefer_final_fields
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\theme\app_theme.dart:32:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\widgets\bottom_nav_bar.dart:25:33 - deprecated_member_use
+
