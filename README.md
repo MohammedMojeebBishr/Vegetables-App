@@ -1,142 +1,147 @@
-# 🥬🍎 متجر باريس للخضروات والفواكه
+🥬🍎 Paris Fruits & Vegetables Store
+🌿 Fresh Every Day... For Better Health 🌿
+Paris Fruits & Vegetables Store is a modern and unique app designed to provide a fast and seamless shopping experience for fresh fruits and vegetables, featuring an elegant user interface that combines simplicity, beauty, and ease of use.
 
-<div align="center">
+🥕 Handpicked Quality • 🍎 Daily Freshness • 🚚 Fast Delivery • 🌿 Natural Products
 
-## 🌿 طازج كل يوم... لصحة أفضل 🌿
+✨ App Concept
+The app offers an integrated e-commerce shopping experience for fresh produce lovers. Users can browse products, view prices and details, add items to the cart, and complete their orders effortlessly.
 
-**متجر باريس للخضروات والفواكه** هو تطبيق عصري ومميز يهدف إلى توفير تجربة سهلة وسريعة لشراء **الخضروات والفواكه الطازجة**، مع واجهة مستخدم أنيقة تجمع بين البساطة والجمال وسهولة الاستخدام.
+It is designed to be more than just an online store—it is a healthy and modern shopping experience that makes accessing fresh produce faster and easier.
 
-> 🥕 جودة نختارها بعناية • 🍎 طزاجة يومية • 🚚 توصيل سريع • 🌿 منتجات طبيعية
+🍅 Key Features
+🛍️ Integrated E-Commerce Store
+Well-organized product displays.
 
-</div>
+High-quality, clear product images.
 
----
+Clear pricing, unit, and quantity details.
 
-## ✨ فكرة التطبيق
+Comprehensive product information.
 
-يقدم التطبيق تجربة تسوق إلكترونية متكاملة لمحبي الخضروات والفواكه الطازجة، حيث يستطيع المستخدم تصفح المنتجات، معرفة الأسعار والتفاصيل، إضافة المنتجات إلى السلة، وإتمام طلبه بسهولة.
+Intuitive categories for easy navigation.
 
-تم تصميم التطبيق ليكون أكثر من مجرد متجر إلكتروني، بل **تجربة تسوق صحية وعصرية** تجعل الوصول إلى المنتجات الطازجة أسهل وأسرع.
+🔎 Smart Search
+Users can quickly search for:
 
----
+🍎 Fruits
 
-## 🍅 أهم المميزات
+🥕 Vegetables
 
-### 🛍️ متجر إلكتروني متكامل
+🥬 Leafy Greens
 
-* عرض الخضروات والفواكه بطريقة منظمة.
-* صور واضحة وعالية الجودة للمنتجات.
-* عرض السعر والوحدة والكمية.
-* تفاصيل كاملة لكل منتج.
-* تصنيفات سهلة للوصول إلى المنتجات.
+🍅 Seasonal Products
 
-### 🔎 بحث ذكي
+🧺 Offers & Bundles
 
-يمكن للمستخدم البحث بسرعة عن:
+🏷️ Product Categories
+🍎 Fruits
 
-* 🍎 الفواكه
-* 🥕 الخضروات
-* 🥬 الورقيات
-* 🍅 المنتجات الموسمية
-* 🧺 العروض والباقات
+Apples
 
-### 🏷️ تصنيفات المنتجات
+Oranges
 
-**🍎 الفواكه**
+Bananas
 
-* التفاح
-* البرتقال
-* الموز
-* العنب
-* الفراولة
-* الرمان
-* وغيرها
+Grapes
 
-**🥬 الخضروات**
+Strawberries
 
-* الطماطم
-* الخيار
-* الجزر
-* البطاطس
-* البصل
-* الفلفل
-* البروكلي
-* وغيرها
+Pomegranates
 
-**🌿 المنتجات الطازجة**
+And more...
 
-* الورقيات
-* الأعشاب
-* المنتجات اليومية
-* المنتجات الموسمية
+🥬 Vegetables
 
----
+Tomatoes
 
-## 🛒 سلة التسوق
+Cucumbers
 
-يوفر التطبيق سلة تسوق سهلة واحترافية تسمح للمستخدم بـ:
+Carrots
 
-* ➕ إضافة المنتجات.
-* ➖ تعديل الكمية.
-* 🗑️ حذف المنتجات.
-* 💰 حساب الإجمالي تلقائياً.
-* 📦 مراجعة الطلب قبل إتمامه.
+Potatoes
 
----
+Onions
 
-## ❤️ المفضلة
+Peppers
 
-يمكن للمستخدم حفظ المنتجات التي يفضلها للوصول إليها بسرعة في المستقبل.
+Broccoli
 
-**نبض القلب عند إضافة المنتج للمفضلة ❤️** يضيف لمسة تفاعلية جميلة تجعل تجربة التطبيق أكثر حيوية.
+And more...
 
----
+🌿 Fresh Produce
 
-## 🚚 الطلب والتوصيل
+Leafy Greens
 
-بعد اختيار المنتجات، يستطيع المستخدم مراجعة طلبه وإدخال بيانات التوصيل ومتابعة حالة الطلب.
+Herbs
 
-### مراحل الطلب
+Daily Produce
 
-`تم إنشاء الطلب` → `قيد التجهيز` → `خرج للتوصيل` → `تم التسليم` ✅
+Seasonal Produce
 
----
+🛒 Shopping Cart
+The app features an easy, professional shopping cart allowing users to:
 
-## 🌱 تجربة مستخدم عصرية
+➕ Add products.
 
-تم تصميم الواجهة بأسلوب **Modern Grocery UI** مع التركيز على:
+➖ Adjust quantities.
 
-* تصميم نظيف ومرتب.
-* بطاقات منتجات جذابة.
-* صور حقيقية للمنتجات.
-* حركات وانتقالات ناعمة.
-* أيقونات واضحة.
-* أزرار سهلة الاستخدام.
-* تصميم متجاوب مع مختلف أحجام الشاشات.
-* تجربة عربية كاملة واتجاه **RTL**.
+🗑️ Remove items.
 
----
+💰 Calculate the total automatically.
 
-### 📦 الطلبات
+📦 Review the order before checkout.
 
-متابعة الطلبات السابقة والحالية وحالتها.
+❤️ Favorites
+Users can save their favorite items for quick access in the future.
 
-### 👤 الحساب الشخصي
+Heartbeat Animation on Favorite ❤️ adds an interactive touch that brings the app experience to life.
 
-إدارة:
+🚚 Ordering & Delivery
+After selecting products, users can review their cart, enter delivery details, and track their order status.
 
-* بيانات المستخدم.
-* العناوين.
-* الطلبات.
-* المفضلة.
-* الإعدادات.
+Order Stages
+Order Placed → In Preparation → Out for Delivery → Delivered ✅
 
----
-## 👨‍💻 البرمجة والتصميم
-**محمد مجيب بشر**
+🌱 Modern User Experience
+The interface is designed with a Modern Grocery UI approach, focusing on:
 
----
+Clean and organized layout.
 
-## 📞 التواصل
-- 967+ 772062777
-- 967+ 782807337
+Attractive product cards.
+
+Real product photography.
+
+Smooth animations and transitions.
+
+Clear iconography.
+
+User-friendly buttons.
+
+Responsive design across all screen sizes.
+
+Full Arabic support and RTL layout.
+
+📦 Orders
+Track active and past orders and their statuses.
+
+👤 Profile
+Manage:
+
+User Profile.
+
+Addresses.
+
+Order History.
+
+Favorites.
+
+Settings.
+
+👨‍💻 Development & Design
+Mohammed Mujeeb Basher
+
+📞 Contact
++967 772062777
+
++967 782807337
